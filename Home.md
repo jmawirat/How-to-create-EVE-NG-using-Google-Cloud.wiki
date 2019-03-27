@@ -33,6 +33,6 @@ Step 4: Update Grub
 
 Step 5: Edit password. Enter the password you desire.
 
-How to create EVE-NG using Google Cloud Part 3/4
+**How to create EVE-NG using Google Cloud Part 3/4**
 
 `wget -O - http://www.eve-ng.net/repo/install-eve.sh | bash -i`
